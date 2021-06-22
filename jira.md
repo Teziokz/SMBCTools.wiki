@@ -1,7 +1,8 @@
 # jira
 
 Open up jira cards in a browser, create and store notes about jira cards.
-## 
+
+***
 
 ### **`jira`**
 Open Jira
