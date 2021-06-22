@@ -2,9 +2,9 @@
 
 ### List of commands
 
-- addjson
-- model
-- slugs
-- validate
-- flow
+- [addjson](https://github.com/Teziokz/SMBCTools/wiki/addjson)
+- [model](https://github.com/Teziokz/SMBCTools/wiki/model)
+- [slugs](https://github.com/Teziokz/SMBCTools/wiki/slugs)
+- [validate](https://github.com/Teziokz/SMBCTools/wiki/validate)
+- [flow](https://github.com/Teziokz/SMBCTools/wiki/flow)
 - jira
