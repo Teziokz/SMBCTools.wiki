@@ -7,4 +7,4 @@
 - [slugs](https://github.com/Teziokz/SMBCTools/wiki/slugs)
 - [validate](https://github.com/Teziokz/SMBCTools/wiki/validate)
 - [flow](https://github.com/Teziokz/SMBCTools/wiki/flow)
-- jira
+- [jira](https://github.com/Teziokz/SMBCTools/wiki/jira)
