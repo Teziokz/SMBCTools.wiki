@@ -2,6 +2,8 @@
 
 Generates a diagram of the form's flow.
 
+***
+
 ### **`flow <form-name>`**
 
 > **Requires [Typora](https://typora.io/)**
