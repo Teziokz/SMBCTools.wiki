@@ -2,7 +2,8 @@
 
 Check if the form's question ids are invalid or missing
 
-## 
+***
+
 ### **`validate <form-name>`**
 
 Validates the JSON form question ids, checks for:
