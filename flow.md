@@ -26,4 +26,4 @@ A live web editor for mermaid can be found [here](https://mermaid-js.github.io/m
 
 Here is an example of what happens when the page 'your-name-details' has been removed. A grayed out page signifies that it doesn't exist and an orange page is one that cannot be reached in the form.
 
-![SampleOutputFlowError](https://user-images.githubusercontent.com/20969276/122891095-26f4ad80-d33c-11eb-89f1-47006853535e.PNG)
+![FlowError](https://user-images.githubusercontent.com/20969276/123241513-22193080-d4d9-11eb-992f-94f60ff9591c.PNG)
