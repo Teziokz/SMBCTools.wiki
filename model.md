@@ -13,6 +13,6 @@ Creates the C# model of the form.
 > This will assume that all all elements that can be used, are used.
 
 ## 
-### **`model -f <form-name>`**
+### **`model -j <form-name>`**
 
 Creates a dummy JSON payload of the form
